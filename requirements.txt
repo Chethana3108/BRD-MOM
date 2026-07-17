@@ -1,0 +1,14 @@
+
+fastapi
+uvicorn
+python-multipart
+python-dotenv
+openai
+openai-whisper
+python-docx
+ffmpeg-python
+faster-whisper
+docxtpl
+docxcompose
+
+

@@ -1,0 +1,24 @@
+# Environment variables
+.env
+
+# Python Bytecode & Caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# Uploads and Output generated at runtime
+uploads/*
+!uploads/.gitkeep
+output/*
+!output/.gitkeep
+
+# Editor & IDE Settings
+.vscode/
+.idea/
+*.swp
